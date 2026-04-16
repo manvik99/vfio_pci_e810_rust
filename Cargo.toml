@@ -1,0 +1,15 @@
+[package]
+name = "vfio_pci_e810_rust"
+version = "0.1.0"
+edition = "2021"
+description = "Pure Rust VFIO userspace driver for Intel E810 NICs"
+license = "MIT"
+
+[features]
+default = []
+c-init = []
+
+[dependencies]
+env_logger = "0.11"
+libc = "0.2"
+log = "0.4"
